@@ -1,0 +1,6 @@
+# Linux Commands Used
+
+ls -l
+chmod 755 file.txt
+useradd username
+ping google.com
